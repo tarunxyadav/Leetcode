@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/tarunxyadav/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3886-sum-of-sortable-integers](https://github.com/tarunxyadav/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/tarunxyadav/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Math
@@ -24,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/tarunxyadav/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/tarunxyadav/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 <!---LeetCode Topics End-->
