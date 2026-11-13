@@ -1,24 +1,38 @@
 
 class Solution {
     public long countNonDecreasingSubarrays(int[] nums, int k) {
-        int n = nums.length;
+        Deque<int[]> dq = new ArrayDeque<>();
+
         long ans = 0;
+        long cost = 0;
+        int j = nums.length - 1;
 
-        for (int i = 0; i < n; i++) {
-            long operations = 0;
-            int maxSoFar = nums[i];
+        for (int i = nums.length - 1; i >= 0; i--) {
+            int count = 1;
 
-            for (int j = i; j < n; j++) {
-                maxSoFar = Math.max(maxSoFar, nums[j]);
+            while (!dq.isEmpty() && dq.peekLast()[0] < nums[i]) {
+                int[] last = dq.pollLast();
 
-                operations += maxSoFar - nums[j];
-
-                if (operations > k) {
-                    break;
-                }
-
-                ans++;
+                cost += (long) (nums[i] - last[0]) * last[1];
+                count += last[1];
             }
+
+            dq.offerLast(new int[]{nums[i], count});
+
+            while (cost > k) {
+                int[] first = dq.pollFirst();
+
+                cost -= first[0] - nums[j];
+                j--;
+
+                if (first[1] > 1) {
+                    dq.offerFirst(new int[]{
+                        first[0], first[1] - 1
+                    });
+                }
+            }
+
+            ans += j - i + 1;
         }
 
         return ans;
