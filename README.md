@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/tarunxyadav/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tarunxyadav/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tarunxyadav/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/tarunxyadav/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/tarunxyadav/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tarunxyadav/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tarunxyadav/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/tarunxyadav/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/tarunxyadav/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tarunxyadav/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tarunxyadav/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Binary Search
@@ -188,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/tarunxyadav/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/tarunxyadav/Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
