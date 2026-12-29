@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0110-balanced-binary-tree](https://github.com/tarunxyadav/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/tarunxyadav/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tarunxyadav/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/tarunxyadav/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0110-balanced-binary-tree](https://github.com/tarunxyadav/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tarunxyadav/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/tarunxyadav/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
@@ -370,4 +372,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/tarunxyadav/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Binary Tree
+|  |
+| ------- |
+| [0110-balanced-binary-tree](https://github.com/tarunxyadav/Leetcode/tree/master/0110-balanced-binary-tree) |
 <!---LeetCode Topics End-->
