@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/tarunxyadav/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/tarunxyadav/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/tarunxyadav/Leetcode/tree/master/3693-climbing-stairs-ii) |
+| [3701-compute-alternating-sum](https://github.com/tarunxyadav/Leetcode/tree/master/3701-compute-alternating-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tarunxyadav/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tarunxyadav/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/tarunxyadav/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/tarunxyadav/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/tarunxyadav/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/tarunxyadav/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3701-compute-alternating-sum](https://github.com/tarunxyadav/Leetcode/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/tarunxyadav/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/tarunxyadav/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
