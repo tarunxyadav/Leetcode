@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/tarunxyadav/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/tarunxyadav/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/tarunxyadav/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2418-sort-the-people](https://github.com/tarunxyadav/Leetcode/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarunxyadav/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/tarunxyadav/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tarunxyadav/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tarunxyadav/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/tarunxyadav/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tarunxyadav/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2418-sort-the-people](https://github.com/tarunxyadav/Leetcode/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tarunxyadav/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/tarunxyadav/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tarunxyadav/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tarunxyadav/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/tarunxyadav/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/tarunxyadav/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2418-sort-the-people](https://github.com/tarunxyadav/Leetcode/tree/master/2418-sort-the-people) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tarunxyadav/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/tarunxyadav/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tarunxyadav/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/tarunxyadav/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/tarunxyadav/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/tarunxyadav/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2418-sort-the-people](https://github.com/tarunxyadav/Leetcode/tree/master/2418-sort-the-people) |
 | [2747-count-zero-request-servers](https://github.com/tarunxyadav/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tarunxyadav/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/tarunxyadav/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
